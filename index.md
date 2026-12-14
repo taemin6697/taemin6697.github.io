@@ -2,8 +2,8 @@
 layout: single
 author_profile: true
 excerpt: >-
-  Taemin Kim is an M.S. student at Korea University building efficient,
-  reliable AI systems for real-world deployment.
+  Taemin Kim is a student in the integrated M.S.–Ph.D. program at Korea
+  University building efficient, reliable AI systems for real-world deployment.
 ---
 
 <div class="hero">
@@ -14,7 +14,7 @@ excerpt: >-
 
 ## About
 
-I am Taemin Kim, an M.S. student in the Department of Computer Science at Korea University. I study how to deploy and serve AI models efficiently when computation, memory, power, and latency are limited.
+I am Taemin Kim, a student in the integrated M.S.–Ph.D. program at Korea University’s Department of Computer Science. I study how to deploy and serve AI models efficiently when computation, memory, power, and latency are limited.
 
 My long-term goal is to make advanced AI more reliable, accessible, and useful outside the lab: on devices, in time-sensitive systems, and in products people can actually use.
 

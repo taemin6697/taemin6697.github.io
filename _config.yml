@@ -2,8 +2,8 @@ title: "Taemin Kim"
 name: "Taemin Kim"
 email: "taemin6697@gmail.com"
 description: >-
-  M.S. student at Korea University working on efficient and reliable AI systems
-  for edge and on-device deployment.
+  Student in the integrated M.S.–Ph.D. program at Korea University working on
+  efficient and reliable AI systems for edge and on-device deployment.
 url: "https://taemin6697.github.io"
 baseurl: ""
 
@@ -30,7 +30,7 @@ author:
   name: "Taemin Kim"
   avatar: "/assets/images/profile/taemin-kim-stadium.png"
   bio: |-
-    M.S. student at Korea University working on efficient, reliable AI systems.
+    Student in the integrated M.S.–Ph.D. program at Korea University, working on efficient, reliable AI systems.
 
     GPU/NPU systems · real-time AI · LLM serving · HCI
   location: "Seoul, Korea"

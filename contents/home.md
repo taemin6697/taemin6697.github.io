@@ -1,4 +1,4 @@
-I'm **Taemin Kim**, an M.S. student in the **Department of Computer Science at Korea University**.
+I'm **Taemin Kim**, a student in the integrated M.S.–Ph.D. program at **Korea University’s Department of Computer Science**.
 
 My research interests lie in **GPU/NPU heterogeneous systems**, **real-time systems**, **large language models**, and **human-computer interaction**. I am particularly interested in efficiently deploying and serving AI models on **edge and on-device systems**, enabling responsive and capable intelligence under practical constraints such as limited computation, memory, power, and latency.
 
@@ -8,7 +8,7 @@ My long-term goal is to develop efficient, reliable, and accessible AI systems t
 taemin6697[at]gmail.com
 
 #### Education
-2025.06 ~ , Mobile Embedded Systems Lab Intern, Advisor: Prof. Sangeun Oh, Korea University. 
+2025.06 ~ , Mobile Embedded Systems Lab, Korea University. Advisor: Prof. Sangeun Oh.
 
 2024.12 ~ 2025.02, Robot Intelligence Lab Intern, Advisor: Prof. Sungjoon Cho, Korea University.
 
