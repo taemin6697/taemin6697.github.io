@@ -60,7 +60,7 @@ excerpt: "Research experience, academic service, featured projects, and awards."
 
 ## Academic service
 
-- **Artifact Evaluation Secondary Reviewer**, [47th IEEE Real-Time Systems Symposium (RTSS 2026)](https://2026.rtss.org/artifact/artifact/).
+- **Artifact Evaluation Reviewer**, [47th IEEE Real-Time Systems Symposium (RTSS 2026)](https://2026.rtss.org/artifact/artifact/).
 
 ## Featured projects
 

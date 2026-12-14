@@ -1,4 +1,4 @@
-I'm **Taemin Kim**, a student in the integrated M.S.–Ph.D. program at **Korea University’s Department of Computer Science**.
+I'm **Taemin Kim**, an integrated M.S.–Ph.D. student at **Korea University’s Department of Computer Science**.
 
 My research interests lie in **GPU/NPU heterogeneous systems**, **real-time systems**, **large language models**, and **human-computer interaction**. I am particularly interested in efficiently deploying and serving AI models on **edge and on-device systems**, enabling responsive and capable intelligence under practical constraints such as limited computation, memory, power, and latency.
 
